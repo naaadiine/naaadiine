@@ -8,7 +8,7 @@ My main tech stack is **Python, React, Flask and SQL**. I also work with JavaScr
 
 I study at **ENSA Béni Mellal**, where I'm part of the **CSIA club** (Documentation & Media Lead) and was Communication Leader at **JLM**.
 
-I'm currently **looking for an initiation internship** in AI, cybersecurity or web development. If you have an opportunity, or just want to talk tech, reach me on [LinkedIn](https://linkedin.com/in/nadine-haragua) or at [nadineharagua@gmail.com](mailto:nadineharagua@gmail.com).
+I'm open to internship opportunities, technical collaborations and projects where I can contribute, learn and grow. If you have an opportunity, or just want to talk tech, reach me on [LinkedIn](https://linkedin.com/in/nadine-haragua) or at [nadineharagua@gmail.com](mailto:nadineharagua@gmail.com).
 
 
 ### Fun Facts
