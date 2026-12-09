@@ -10,7 +10,6 @@ I study at **ENSA Béni Mellal**, where I'm part of the **CSIA club** (Documenta
 
 I'm currently **looking for an initiation internship** in AI, cybersecurity or web development. If you have an opportunity, or just want to talk tech, reach me on [LinkedIn](https://linkedin.com/in/nadine-haragua) or at [nadineharagua@gmail.com](mailto:nadineharagua@gmail.com).
 
-My pinned projects are coming soon, so keep an eye on this space! 🚀
 
 ### Fun Facts
 
