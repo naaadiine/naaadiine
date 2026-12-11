@@ -13,7 +13,7 @@ I'm open to internship opportunities, technical collaborations and projects wher
 
 ### Fun Facts
 
-- 🗣️ I speak 3 languages: Arabic, French and English
+- 🗣️ I speak 3 languages
 - 🧮 I was a finalist at the National Mathematics Olympiads
 - 🔐 I'm learning to build AI systems *and* protect them
 - 🎓 Certified in Python & Flask, Data Analytics with AI, and Cybersecurity Awareness
